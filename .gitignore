@@ -1,0 +1,17 @@
+# Node / Worker
+node_modules/
+.wrangler/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated artifacts
+vectors.ndjson
+md-docs
+
+# Logs
+*.log
+.DS_Store
